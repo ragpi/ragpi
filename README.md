@@ -171,6 +171,14 @@ large path, set `PG_UPDATE_VECTOR_EXTENSION=true` to run `ALTER EXTENSION vector
 startup — note this upgrades the extension for the **entire** database, so back up and
 revalidate other pgvector-dependent applications first.
 
+## Deployment
+
+Ragpi runs with Docker Compose (`docker-compose.prod.yml`: API, Celery
+worker, Postgres with pgvector, and Redis). To run it on
+[Floo](https://getfloo.com) instead, with the API and worker hosted on Floo
+and Floo managed Postgres as the document store, see
+[Deploy Ragpi on Floo](docs/deploy-on-floo.md).
+
 ## Integrations
 
 Ragpi supports the following integrations for interacting with the AI assistant:
